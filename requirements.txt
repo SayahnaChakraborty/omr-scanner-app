@@ -1,0 +1,9 @@
+streamlit>=1.38.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+fpdf2>=2.7.9
+pymupdf>=1.24.0
+easyocr>=1.7.1
+Pillow>=10.4.0
